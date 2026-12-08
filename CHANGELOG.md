@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.1](https://github.com/bigknoxy/chop-it-like-its-hawt/compare/v1.3.0...v1.3.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** resolve Dependabot security alerts ([#27](https://github.com/bigknoxy/chop-it-like-its-hawt/issues/27)) ([3473c0e](https://github.com/bigknoxy/chop-it-like-its-hawt/commit/3473c0e476301240aa911b26e4fa7d02acfc781b))
+
 ## [1.3.0](https://github.com/bigknoxy/chop-it-like-its-hawt/compare/v1.2.0...v1.3.0) (2026-03-03)
 
 
